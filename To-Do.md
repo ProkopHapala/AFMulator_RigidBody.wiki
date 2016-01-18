@@ -5,6 +5,12 @@
 ### Minor
 * All `class` types should start with capital letter
 
+### Physical System
+* make `PhysicalSystem` and from it inheriate `PhysicalSystemEditor`
+* to `PhysicalSystem` put just core functionality
+* to `PhysicalSystemEditor` put all manipulation ( like rotate system, UI etc. ) 
+* some of utilities which are dependent on `UI` or `AppMode` very much move to `AppMode`
+
 ### AppMode 
 * AppMode defines 1) user interface (`UI`, screens, input handling ) and 2) simulation process
 * rename abstractAppMode to AppMode and define basic behaviour here
