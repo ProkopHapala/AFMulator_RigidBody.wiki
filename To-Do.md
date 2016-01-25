@@ -1,3 +1,10 @@
+# Sciencetific
+
+### Hysteresis
+* **forth-and-back scan** - obtain two force (Energy) curves, jumps between these two curves can be estimated byl Arhenius law later in prosprocessing. Include effects of finite amplitude (somehow) into this prostprocesing.
+* **Store total energy** - If there are no-conservative forces the potential energy cannot be estimated from integration of force, therefore consideration about hysteressi curves would would require E-z curves rahter than F-z curves.
+* **Finite temperature** - instead of fire relaxation do Free-energy sampling using MD whith thermostat. 
+
 # Simulation & Numerics & Performance
 
 * Initialization of probe-particle at begining of each scan line sis strange; see especially in interactive mode `appRelaxTipOne`
