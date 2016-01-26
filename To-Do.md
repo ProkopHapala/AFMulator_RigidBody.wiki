@@ -11,6 +11,18 @@
 * There is just one optimization step per frame. This is probably inefficient ... probably put there inner loop
 * `Surface` and `Tip` object are dynamical (referenced by pointer) in PhysicalSystem, while it could be easily made static ... is this considerable performance hit?
 
+# User interface
+
+### Scripting
+ * make `appModeFileScript` where the scan would be directed by script in a file ... the output would be written as plain text according to this script file
+ * the script can has simple proprietary commands like `changePos 1.15 3.01 4.60` but it can also use lightweight  `lua` scripting language, which would be probably even simpler to implement. See `/home/prokop/Dropbox/MyDevSW/Ccko/lua/SDLconsole_lua` in my dropbox
+ * this would be setep in way to converting the program into a library ( which would be then called from python )
+
+### Python library interface
+ * `appMode` are supposed to run as indepedent applications. So they can be initialized and destroyed from simple `extern C{}` and  `ctypes` from python (including graphics window)
+ * it would be good to separate graphics and interactive **GUI** from computational **core**.
+
+
 
 # Main reorganization
 
