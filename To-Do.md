@@ -7,6 +7,7 @@
 
 # Simulation & Numerics & Performance
 
+* Put Grid Forcefield inside, currently most of the computational time is spend by computation of pairwise interactions with fixed geometry of the substrate (NaCl).
 * Initialization of probe-particle at begining of each scan line sis strange; see especially in interactive mode `appRelaxTipOne`
 * There is just one optimization step per frame. This is probably inefficient ... probably put there inner loop
 * `Surface` and `Tip` object are dynamical (referenced by pointer) in PhysicalSystem, while it could be easily made static ... is this considerable performance hit?
